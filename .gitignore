@@ -1,0 +1,16 @@
+# --- Security (NEVER UPLOAD THESE) ---
+.env
+*.pem
+secrets.json
+
+# --- Python / Django ---
+venv/
+__pycache__/
+*.pyc
+db.sqlite3
+media/
+
+# --- Frontend / Node ---
+frontend/node_modules/
+frontend/dist/
+.DS_Store
